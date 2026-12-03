@@ -1,0 +1,3 @@
+model,mean_image_median_ms,median_image_median_ms,total_detections
+YOLOv8n,155.54958999855444,134.14000000921078,22
+Faster R-CNN,2461.7000299913343,2375.6925499765202,49
