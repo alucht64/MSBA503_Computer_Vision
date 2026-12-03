@@ -137,13 +137,3 @@ listed source license; this includes ShareAlike where applicable.
 Pretrained weights and `.venv` are excluded from Git. Each checkpoint is downloaded
 from its upstream provider during the first run and hashed in the environment record.
 `download_weights.py` pins the exact source URLs and checksums used in this experiment.
-
-## Assignment review
-
-Codex assisted with project construction, execution, and report preparation.
-The student should review the code, predictions, and interpretation; explain the
-method in their own words; and follow the professor's rules for AI assistance.
-The original assignment PDF was not available during construction. Verify its
-rubric, required model variants, timing rules, and submission format before submitting.
-
-This project is contained in its own folder and does not modify SurfCrawler.
